@@ -35,7 +35,7 @@
     </Publish>
   </Networking>
   <WebUI>http://[IP]:[PORT:10880]/ui/</WebUI>
-  <Icon>https://d36jcksde1wxzq.cloudfront.net/be7833db9bddb4494d2a7c3dd659199a.png</Icon>
+  <Icon>https://raw.githubusercontent.com/DanRegalia/UNRAID/main/images/shared-apache-hopweb-dev-unraid-icon.png</Icon>
 
   <Network Default="bridge">bridge</Network>
 
